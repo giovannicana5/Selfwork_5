@@ -1,0 +1,34 @@
+body {
+    background-color: black;
+}
+header {
+    background: linear-gradient(to top, black, transparent), url('https://www.popcornclub.net/wp-content/uploads/2024/05/cinema-italiano.jpg') center/cover no-repeat;
+}
+h1 {
+    letter-spacing: 10px;
+}
+ul {
+    list-style-type: none;
+}
+.carousel-custom {
+    border-radius: 12px;
+}
+.accordion-button:hover, .accordion-body {
+    background-color: black;
+    color: white;
+}
+@media screen and (max-width: 600px) {
+    .grid-system-card-custom {
+        display: flex;
+        flex-direction: column;
+    }
+    .card-custom {
+        margin: 12px 0px;
+    }
+    .form-custom {
+        padding: 0px 36px;
+    }
+    .accordion-custom {
+        padding: 0px 32px;
+    }    
+}
